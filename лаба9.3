@@ -1,0 +1,8 @@
+def array_diff_very_fast(a, b)
+  # Строим хеш из b для поиска за O(1)
+  b_set = {}
+  b.each { |x| b_set[x] = true }
+
+  # Один проход по a с проверкой по хешу
+  a.reject { |x| b_set.key?(x) }
+end
