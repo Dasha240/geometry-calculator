@@ -1,0 +1,12 @@
+def remove_duplicates_stable(lst, key=None):
+    seen = set()
+    result = []
+
+    for item in lst:
+        k = item if key is None else key(item)
+
+        if k not in seen:
+            seen.add(k)
+            result.append(item)
+
+    return result
