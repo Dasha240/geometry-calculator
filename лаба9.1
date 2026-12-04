@@ -1,0 +1,7 @@
+def capital(capitals)
+  capitals.map do |entry|
+    place = entry[:state] || entry['state'] || entry[:country] || entry['country']
+    cap   = entry[:capital] || entry['capital']
+    "The capital of #{place} is #{cap}"
+  end
+end
